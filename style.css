@@ -1,0 +1,103 @@
+/* COR DE FUNDO */
+body {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+/* Titulo */
+h1 {
+    color: #dbeafe;
+}
+
+/* Espaço entre textos */
+p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+/* Espaço do título */
+h1 {
+    margin-bottom: 20px;
+}
+
+/* Espaço antes da lista */
+h3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #93c5fd;
+}
+/* Botões */
+.botao {
+    display: block;
+    margin: 15px auto;
+    width: 60%;
+    text-align: center;
+
+    background: #3b82f6;           /* azul sólido, igual antes */
+    color: white;
+    padding: 15px 30px;            /* mais espaço dentro do botão */
+    border-radius: 30px;           /* borda bem arredondada */
+
+    border: 5px solid #3b82f6;    /* borda grossa azul, como você quer */
+
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: all 0.3s ease;
+}
+
+.botao:hover {
+    background: #2563eb;           /* azul mais escuro no hover */
+    border-color: #2563eb;         /* borda muda junto */
+    cursor: pointer;
+    transform: scale(1.05);        /* leve aumento */
+}
+
+a {
+    color: #93c5fd;
+    text-decoration: underline;
+}
+/* Efeito ao passar o mouse */
+a:hover {
+    color: #38bdf8;
+}
+.foto-perfil {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+}
+/* Textos */
+p{
+    color: #dbeafe;
+}
+/* h3*/
+    p{
+        color: #dbeafe;
+    }
+
+ /* ul e li: mudar cor */
+ul, li {
+color: #dbeafe;
+}
+
+/* h4 mudar cor */
+    h4{
+        color: #93c5fd;
+    }
+
+    img {
+        width: 210px;
+        height: auto;
+       
+    }
+    li{
+        margin-bottom: 30px;
+    }
+    li{
+        margin: 0;
+        padding: 0;
+    }
+    
